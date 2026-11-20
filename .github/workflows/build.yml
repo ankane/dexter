@@ -7,6 +7,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - postgres: 19
+            ruby: "4.0"
           - postgres: 18
             ruby: "4.0"
           - postgres: 17

@@ -1,10 +1,10 @@
 # dependencies
+require "csv"
 require "pg"
 require "pg_query"
 require "slop"
 
 # stdlib
-require "csv"
 require "json"
 require "set"
 require "time"
